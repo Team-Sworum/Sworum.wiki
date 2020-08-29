@@ -14,3 +14,7 @@
 1. Run after CFN update
 2. API tests
 3. Also browser tests?
+
+Should probably do AMI/CFN/e2e steps in the same job to control concurrency.
+
+Failure handling isn't a high priority when you're yolo'ing an untested build into prod and causing an outage every time.
